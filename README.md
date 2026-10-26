@@ -28,7 +28,7 @@ As a Full Stack Developer, I build software solutions that integrate third-party
 🌱 Currently, I'm learning DevOps, Cybersecurity, and also exploring blockchain and smart contracts on my own, at my own pace, and using some MOOCs.
 
 ### 📒 Experience
-<b>Remote Full - Stack developer </b>
+<b>Remote BackEnd developer <a href="https://www.todoalojamiento.ar/">TodoAlojamiento</a></b>
 <br>2026 - Currently
 
 Semi-Sr Developer position with orientation on Agents & AI.
